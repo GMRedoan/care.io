@@ -3,12 +3,10 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-
 import { FaShieldAlt, FaUserCheck, FaBolt } from "react-icons/fa";
 import { HiSparkles } from "react-icons/hi";
 import { MdOutlineWebhook } from "react-icons/md";
 import { CgMoreVertical } from "react-icons/cg";
-
 import Button1 from "../reusable/Button1";
 import { Playfair_Display } from "next/font/google";
 import Animate from "../reusable/Animate";
@@ -22,9 +20,9 @@ const play = Playfair_Display({
 });
 
 const images = [
-  "https://i.ibb.co.com/N2Jk4KdY/un1.jpg",
-  "https://i.ibb.co.com/zTWB2QmL/rohit-dey-slpgu-KH5-Mgs-unsplash.jpg",
-  "https://i.ibb.co.com/wr0q0HZh/vitaly-gariev-BUNNEclz-y-Q-unsplash.jpg",
+  "https://images.unsplash.com/photo-1780329928812-67cfbdc1d979?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  "https://images.unsplash.com/photo-1762955911431-4c44c7c3f408?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  "https://images.unsplash.com/photo-1758691462248-102a14da7484?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
 ];
 
 const Banner = () => {

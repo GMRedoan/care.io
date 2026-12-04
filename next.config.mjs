@@ -5,22 +5,26 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "i.ibb.co.com"
+        hostname: "i.ibb.co.com",
       },
       {
         protocol: "https",
-        hostname: "i.ibb.co"
+        hostname: "i.ibb.co",
       },
       {
         protocol: "https",
-        hostname: "images.unsplash.com"
+        hostname: "images.unsplash.com",
       },
       {
         protocol: "https",
         hostname: "res.cloudinary.com",
-      }
-    ]
-  }
+      },
+      {
+        protocol: "https",
+        hostname: "media.istockphoto.com",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
